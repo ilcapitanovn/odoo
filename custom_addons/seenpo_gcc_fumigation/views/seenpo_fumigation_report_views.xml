@@ -28,9 +28,9 @@
                 <filter string="Draft" name="draft" domain="[('state', '=', 'draft')]"/>
                 <filter string="Cancelled" name="cancelled" domain="[('state', '=', 'cancelled')]"/>
                 <separator/>
-                <filter string="Fumigation Date" name="filter_fumigation_date" date="fumigation_date"/>
-                <filter string="Shipment Date" name="filter_shipment_date" date="shipment_date"/>
-                <filter string="Issued Date" name="filter_issued_date" date="issued_date"/>
+                <filter string="Fumigation Date" name="filter_fumigation_date" date="fumigation_date" default_period="this_year"/>
+                <filter string="Shipment Date" name="filter_shipment_date" date="shipment_date" default_period="this_year"/>
+                <filter string="Issued Date" name="filter_issued_date" date="issued_date" default_period="this_year"/>
                 <separator/>
                 <filter string="Sea" name="transport_sea" domain="[('transport_type', '=', 'sea')]"/>
                 <filter string="Road" name="transport_road" domain="[('transport_type', '=', 'road')]"/>
