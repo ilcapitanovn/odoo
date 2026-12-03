@@ -575,7 +575,6 @@
     <menuitem id="menu_seenpo_fumigation_reporting"
               name="Reporting"
               parent="menu_seenpo_fumigation_root"
-              action="action_seenpo_fumigation_empty"
               sequence="40"/>
 
     <menuitem id="menu_seenpo_fumigation_setting"

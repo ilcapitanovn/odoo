@@ -38,3 +38,351 @@ msgstr "Số chứng thư"
 #. module: seenpo_gcc_fumigation
 msgid "Customer"
 msgstr "Khách hàng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__certificate_count
+msgid "# Certificates"
+msgstr "SL chứng thư"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__container_count
+msgid "# Containers"
+msgstr "SL container"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__active
+msgid "Active"
+msgstr "Đang hoạt động"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields.selection,name:seenpo_gcc_fumigation.selection__seenpo_fumigation_report__transport_type__air
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Air"
+msgstr "Đường hàng không"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__all_container_nos
+msgid "All Containers of Certificate"
+msgstr "Tất cả container của chứng thư"
+
+#. module: seenpo_gcc_fumigation
+#: model_terms:ir.actions.act_window,help:seenpo_gcc_fumigation.action_seenpo_fumigation_report_analysis
+msgid ""
+"Analyse certificates and containers by customer, period, transport type, "
+"port..."
+msgstr ""
+"Phân tích chứng thư và container theo khách hàng, kỳ, loại vận chuyển, "
+"cảng..."
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields.selection,name:seenpo_gcc_fumigation.selection__seenpo_fumigation_report__state__approved
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Approved"
+msgstr "Đã duyệt"
+
+#. module: seenpo_gcc_fumigation
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Archived"
+msgstr "Đã lưu trữ"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__bl_number
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Bill of Lading"
+msgstr "Số vận đơn"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__branch_id
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Branch"
+msgstr "Chi nhánh"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields.selection,name:seenpo_gcc_fumigation.selection__seenpo_fumigation_report__state__cancelled
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Cancelled"
+msgstr "Đã huỷ"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__certificate_id
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Certificate"
+msgstr "Chứng thư"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__name
+msgid "Certificate No."
+msgstr "Số chứng thư"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.actions.act_window,name:seenpo_gcc_fumigation.action_seenpo_fumigation_report_container
+#: model:ir.ui.menu,name:seenpo_gcc_fumigation.menu_seenpo_fumigation_report_container
+msgid "Certificates & Containers"
+msgstr "Chứng thư & Container"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__chemical_id
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Chemical"
+msgstr "Hoá chất"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__cargo_name
+msgid "Commodity"
+msgstr "Tên hàng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__company_id
+msgid "Company"
+msgstr "Công ty"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__consignee_id
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Consignee"
+msgstr "Người nhận hàng"
+
+#. module: seenpo_gcc_fumigation
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_form
+msgid "Container & Dates"
+msgstr "Container & Ngày"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__container_line_id
+msgid "Container Line"
+msgstr "Dòng container"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__container_no
+msgid "Container No."
+msgstr "Số container"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__user_id
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Created by"
+msgstr "Người tạo"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__create_date
+msgid "Created on"
+msgstr "Ngày tạo"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__customer_id
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Customer"
+msgstr "Khách hàng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__defumigation_date
+msgid "Defumigation Date"
+msgstr "Ngày giải phóng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__dosage_number
+msgid "Dosage (avg)"
+msgstr "Liều lượng (TB)"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields.selection,name:seenpo_gcc_fumigation.selection__seenpo_fumigation_report__state__draft
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Draft"
+msgstr "Nháp"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,help:seenpo_gcc_fumigation.field_seenpo_fumigation_report__all_container_nos
+msgid "Every container number of the certificate, comma separated."
+msgstr "Tất cả số container của chứng thư, cách nhau bởi dấu phẩy."
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__exposure_time_hour
+msgid "Exposure Time (avg)"
+msgstr "Thời gian ủ (TB)"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.actions.act_window,name:seenpo_gcc_fumigation.action_seenpo_fumigation_report_analysis
+#: model:ir.ui.menu,name:seenpo_gcc_fumigation.menu_seenpo_fumigation_report_analysis
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_form
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_graph
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_pivot
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_tree
+msgid "Fumigation Analysis"
+msgstr "Phân tích hun trùng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model,name:seenpo_gcc_fumigation.model_seenpo_fumigation_report
+msgid "Fumigation Analysis Report"
+msgstr "Báo cáo phân tích hun trùng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__fumigation_date
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Fumigation Date"
+msgstr "Ngày hun trùng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__fumigation_place
+msgid "Fumigation Place"
+msgstr "Nơi hun trùng"
+
+#. module: seenpo_gcc_fumigation
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Group By"
+msgstr "Nhóm theo"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__issued_date
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Issued Date"
+msgstr "Ngày cấp"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__vessel_name
+msgid "Mean of Conveyance"
+msgstr "Phương tiện vận chuyển"
+
+#. module: seenpo_gcc_fumigation
+#: model_terms:ir.actions.act_window,help:seenpo_gcc_fumigation.action_seenpo_fumigation_report_analysis
+#: model_terms:ir.actions.act_window,help:seenpo_gcc_fumigation.action_seenpo_fumigation_report_container
+msgid "No data yet!"
+msgstr "Chưa có dữ liệu!"
+
+#. module: seenpo_gcc_fumigation
+#: model_terms:ir.actions.act_window,help:seenpo_gcc_fumigation.action_seenpo_fumigation_report_container
+msgid ""
+"One line per container of every certificate. Use the filters, then\n"
+"               select all lines and use Action &gt; Export to get an Excel file\n"
+"               for reconciliation."
+msgstr ""
+"Mỗi dòng là một container của chứng thư. Dùng bộ lọc, chọn tất cả các dòng "
+"rồi bấm Thao tác &gt; Xuất để lấy file Excel đối chiếu."
+
+#. module: seenpo_gcc_fumigation
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_form
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_tree
+msgid "Open Certificate"
+msgstr "Mở chứng thư"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields.selection,name:seenpo_gcc_fumigation.selection__seenpo_fumigation_report__state__submitted
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Pending"
+msgstr "Chờ duyệt"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__delivery_place
+msgid "Place of Delivery"
+msgstr "Nơi giao hàng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__port_discharge_id
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Port of Discharge"
+msgstr "Cảng dỡ hàng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__port_loading_id
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Port of Loading"
+msgstr "Cảng xếp hàng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__province_id
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Province/City"
+msgstr "Tỉnh/Thành phố"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__quantity
+msgid "Quantity"
+msgstr "Số lượng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.ui.menu,name:seenpo_gcc_fumigation.menu_seenpo_fumigation_reporting
+msgid "Reporting"
+msgstr "Báo cáo"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields.selection,name:seenpo_gcc_fumigation.selection__seenpo_fumigation_report__transport_type__road
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Road"
+msgstr "Đường bộ"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields.selection,name:seenpo_gcc_fumigation.selection__seenpo_fumigation_report__transport_type__sea
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Sea"
+msgstr "Đường biển"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__seal_no
+msgid "Seal No."
+msgstr "Số seal"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__sequence
+msgid "Sequence"
+msgstr "Thứ tự"
+
+#. module: seenpo_gcc_fumigation
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_form
+msgid "Shipment"
+msgstr "Lô hàng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__shipment_date
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Shipment Date"
+msgstr "Ngày giao hàng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__shipper_id
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Shipper"
+msgstr "Người giao hàng"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__state
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Status"
+msgstr "Trạng thái"
+
+#. module: seenpo_gcc_fumigation
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_tree
+msgid "Total Certificates"
+msgstr "Tổng số chứng thư"
+
+#. module: seenpo_gcc_fumigation
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_tree
+msgid "Total Containers"
+msgstr "Tổng số container"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__transport_type
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Transport Type"
+msgstr "Loại vận chuyển"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields,field_description:seenpo_gcc_fumigation.field_seenpo_fumigation_report__gross_weight
+msgid "Weight"
+msgstr "Trọng lượng"
+
+#. module: seenpo_gcc_fumigation
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "With Container No."
+msgstr "Có số container"
+
+#. module: seenpo_gcc_fumigation
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Without Container No."
+msgstr "Không có số container"
+
+#. module: seenpo_gcc_fumigation
+#: model:ir.model.fields.selection,name:seenpo_gcc_fumigation.selection__seenpo_fumigation_report__transport_type__pallet
+#: model_terms:ir.ui.view,arch_db:seenpo_gcc_fumigation.view_seenpo_fumigation_report_search
+msgid "Wooden Pallet"
+msgstr "Pallet gỗ"
+

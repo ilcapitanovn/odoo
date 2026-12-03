@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Bao Thinh Software - Tuan Huynh
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+
+    <!-- ============================================================== -->
+    <!-- Search view (filters + group by), same idea as Sales Analysis   -->
+    <!-- ============================================================== -->
+    <record id="view_seenpo_fumigation_report_search" model="ir.ui.view">
+        <field name="name">seenpo.fumigation.report.search</field>
+        <field name="model">seenpo.fumigation.report</field>
+        <field name="arch" type="xml">
+            <search string="Fumigation Analysis">
+                <field name="name"/>
+                <field name="container_no"/>
+                <field name="seal_no"/>
+                <field name="bl_number"/>
+                <field name="customer_id"/>
+                <field name="shipper_id"/>
+                <field name="consignee_id"/>
+                <field name="vessel_name"/>
+                <field name="cargo_name"/>
+                <field name="province_id"/>
+                <field name="branch_id" groups="base.group_no_one"/>
+                <separator/>
+                <filter string="Approved" name="approved" domain="[('state', '=', 'approved')]"/>
+                <filter string="Pending" name="submitted" domain="[('state', '=', 'submitted')]"/>
+                <filter string="Draft" name="draft" domain="[('state', '=', 'draft')]"/>
+                <filter string="Cancelled" name="cancelled" domain="[('state', '=', 'cancelled')]"/>
+                <separator/>
+                <filter string="Fumigation Date" name="filter_fumigation_date" date="fumigation_date"/>
+                <filter string="Shipment Date" name="filter_shipment_date" date="shipment_date"/>
+                <filter string="Issued Date" name="filter_issued_date" date="issued_date"/>
+                <separator/>
+                <filter string="Sea" name="transport_sea" domain="[('transport_type', '=', 'sea')]"/>
+                <filter string="Road" name="transport_road" domain="[('transport_type', '=', 'road')]"/>
+                <filter string="Wooden Pallet" name="transport_pallet" domain="[('transport_type', '=', 'pallet')]"/>
+                <filter string="Air" name="transport_air" domain="[('transport_type', '=', 'air')]"/>
+                <separator/>
+                <filter string="With Container No." name="has_container" domain="[('container_no', '!=', False)]"/>
+                <filter string="Without Container No." name="no_container" domain="[('container_no', '=', False)]"/>
+                <separator/>
+                <filter string="Archived" name="inactive" domain="[('active', '=', False)]"/>
+                <group expand="0" string="Group By">
+                    <filter string="Customer" name="group_customer" context="{'group_by': 'customer_id'}"/>
+                    <filter string="Certificate" name="group_certificate" context="{'group_by': 'certificate_id'}"/>
+                    <filter string="Bill of Lading" name="group_bl" context="{'group_by': 'bl_number'}"/>
+                    <filter string="Shipper" name="group_shipper" context="{'group_by': 'shipper_id'}"/>
+                    <filter string="Consignee" name="group_consignee" context="{'group_by': 'consignee_id'}"/>
+                    <separator/>
+                    <filter string="Transport Type" name="group_transport_type" context="{'group_by': 'transport_type'}"/>
+                    <filter string="Chemical" name="group_chemical" context="{'group_by': 'chemical_id'}"/>
+                    <filter string="Status" name="group_state" context="{'group_by': 'state'}"/>
+                    <separator/>
+                    <filter string="Province/City" name="group_province" context="{'group_by': 'province_id'}"/>
+                    <filter string="Branch" name="group_branch" context="{'group_by': 'branch_id'}"/>
+                    <filter string="Port of Loading" name="group_port_loading" context="{'group_by': 'port_loading_id'}"/>
+                    <filter string="Port of Discharge" name="group_port_discharge" context="{'group_by': 'port_discharge_id'}"/>
+                    <filter string="Created by" name="group_user" context="{'group_by': 'user_id'}"/>
+                    <separator/>
+                    <filter string="Fumigation Date" name="group_fumigation_date" context="{'group_by': 'fumigation_date:month'}"/>
+                    <filter string="Shipment Date" name="group_shipment_date" context="{'group_by': 'shipment_date:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <!-- ============================================================== -->
+    <!-- Pivot                                                           -->
+    <!-- ============================================================== -->
+    <record id="view_seenpo_fumigation_report_pivot" model="ir.ui.view">
+        <field name="name">seenpo.fumigation.report.pivot</field>
+        <field name="model">seenpo.fumigation.report</field>
+        <field name="arch" type="xml">
+            <pivot string="Fumigation Analysis" sample="1">
+                <field name="customer_id" type="row"/>
+                <field name="fumigation_date" interval="month" type="col"/>
+                <field name="certificate_count" type="measure"/>
+                <field name="container_count" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <!-- ============================================================== -->
+    <!-- Graph                                                           -->
+    <!-- ============================================================== -->
+    <record id="view_seenpo_fumigation_report_graph" model="ir.ui.view">
+        <field name="name">seenpo.fumigation.report.graph</field>
+        <field name="model">seenpo.fumigation.report</field>
+        <field name="arch" type="xml">
+            <graph string="Fumigation Analysis" type="bar" sample="1">
+                <field name="fumigation_date" interval="month"/>
+                <field name="certificate_count" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <!-- ============================================================== -->
+    <!-- List: one line per container (for accounting reconciliation)   -->
+    <!-- ============================================================== -->
+    <record id="view_seenpo_fumigation_report_tree" model="ir.ui.view">
+        <field name="name">seenpo.fumigation.report.tree</field>
+        <field name="model">seenpo.fumigation.report</field>
+        <field name="arch" type="xml">
+            <tree string="Fumigation Analysis" create="0" edit="0" delete="0" sample="1">
+                <field name="name"/>
+                <field name="fumigation_date"/>
+                <field name="shipment_date" optional="show"/>
+                <field name="issued_date" optional="hide"/>
+                <field name="customer_id"/>
+                <field name="shipper_id" optional="hide"/>
+                <field name="consignee_id" optional="hide"/>
+                <field name="transport_type" optional="show"/>
+                <field name="bl_number" optional="show"/>
+                <field name="vessel_name" optional="show"/>
+                <field name="container_no"/>
+                <field name="seal_no" optional="show"/>
+                <field name="all_container_nos" optional="hide"/>
+                <field name="port_loading_id" optional="hide"/>
+                <field name="port_discharge_id" optional="hide"/>
+                <field name="delivery_place" optional="hide"/>
+                <field name="cargo_name" optional="hide"/>
+                <field name="quantity" optional="hide"/>
+                <field name="gross_weight" optional="hide"/>
+                <field name="chemical_id" optional="hide"/>
+                <field name="fumigation_place" optional="hide"/>
+                <field name="province_id" optional="hide"/>
+                <field name="branch_id" optional="hide"/>
+                <field name="company_id" optional="hide" groups="base.group_multi_company"/>
+                <field name="certificate_count" optional="hide" sum="Total Certificates"/>
+                <field name="container_count" optional="show" sum="Total Containers"/>
+                <field name="state" widget="badge" optional="show"
+                       decoration-success="state == 'approved'"
+                       decoration-warning="state == 'submitted'"
+                       decoration-info="state == 'draft'"
+                       decoration-muted="state == 'cancelled'"/>
+                <button name="action_open_certificate" type="object" icon="fa-external-link"
+                        title="Open Certificate"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Read-only form (when a line is opened from the list) -->
+    <record id="view_seenpo_fumigation_report_form" model="ir.ui.view">
+        <field name="name">seenpo.fumigation.report.form</field>
+        <field name="model">seenpo.fumigation.report</field>
+        <field name="arch" type="xml">
+            <form string="Fumigation Analysis" create="0" edit="0" delete="0">
+                <header>
+                    <button name="action_open_certificate" type="object" string="Open Certificate"
+                            class="oe_highlight"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group string="Shipment">
+                            <field name="customer_id"/>
+                            <field name="shipper_id"/>
+                            <field name="consignee_id"/>
+                            <field name="transport_type"/>
+                            <field name="bl_number"/>
+                            <field name="vessel_name"/>
+                            <field name="port_loading_id"/>
+                            <field name="port_discharge_id"/>
+                            <field name="cargo_name"/>
+                        </group>
+                        <group string="Container &amp; Dates">
+                            <field name="container_no"/>
+                            <field name="seal_no"/>
+                            <field name="all_container_nos"/>
+                            <field name="fumigation_date"/>
+                            <field name="shipment_date"/>
+                            <field name="issued_date"/>
+                            <field name="chemical_id"/>
+                            <field name="province_id"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- ============================================================== -->
+    <!-- Actions                                                         -->
+    <!-- ============================================================== -->
+    <record id="action_seenpo_fumigation_report_analysis" model="ir.actions.act_window">
+        <field name="name">Fumigation Analysis</field>
+        <field name="res_model">seenpo.fumigation.report</field>
+        <field name="view_mode">pivot,graph,tree,form</field>
+        <field name="search_view_id" ref="view_seenpo_fumigation_report_search"/>
+        <field name="context">{
+            'search_default_approved': 1,
+            'search_default_filter_fumigation_date': 1,
+        }</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_empty_folder">No data yet!</p>
+            <p>Analyse certificates and containers by customer, period, transport type, port...</p>
+        </field>
+    </record>
+
+    <record id="action_seenpo_fumigation_report_container" model="ir.actions.act_window">
+        <field name="name">Certificates &amp; Containers</field>
+        <field name="res_model">seenpo.fumigation.report</field>
+        <field name="view_mode">tree,pivot,graph,form</field>
+        <field name="search_view_id" ref="view_seenpo_fumigation_report_search"/>
+        <field name="context">{
+            'search_default_approved': 1,
+        }</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_empty_folder">No data yet!</p>
+            <p>One line per container of every certificate. Use the filters, then
+               select all lines and use Action &gt; Export to get an Excel file
+               for reconciliation.</p>
+        </field>
+    </record>
+
+    <!-- ============================================================== -->
+    <!-- Menus: Reporting becomes a dropdown like Sales > Reporting      -->
+    <!-- ============================================================== -->
+    <record id="menu_seenpo_fumigation_reporting" model="ir.ui.menu">
+        <field name="action" eval="False"/>
+    </record>
+
+    <menuitem id="menu_seenpo_fumigation_report_analysis"
+              name="Fumigation Analysis"
+              parent="menu_seenpo_fumigation_reporting"
+              action="action_seenpo_fumigation_report_analysis"
+              sequence="10"/>
+
+    <menuitem id="menu_seenpo_fumigation_report_container"
+              name="Certificates &amp; Containers"
+              parent="menu_seenpo_fumigation_reporting"
+              action="action_seenpo_fumigation_report_container"
+              sequence="20"/>
+
+</odoo>

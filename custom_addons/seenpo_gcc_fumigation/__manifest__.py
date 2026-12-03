@@ -3,7 +3,7 @@
 
 {
     "name": "Fumigation Certificates",
-    "version": "15.0.1.3.6",
+    "version": "15.0.1.4.0",
     "author": "Tuan Huynh, " "Odoo Community Association (OCA)",
     'summary': """ Manage fumigation certificates with QR and bilingual UI.""",
     'description': """
@@ -30,6 +30,7 @@
         'views/seenpo_fumigation_report_config_views.xml',
         'views/seenpo_fumigation_certificate_views.xml',
         'views/seenpo_fumigation_dashboard_views.xml',
+        'views/seenpo_fumigation_report_views.xml',
         'wizard/fumigation_report_preview_wizard_views.xml'
     ],
     "assets": {
